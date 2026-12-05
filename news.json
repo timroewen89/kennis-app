@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-05T13:20:40.536Z",
+  "generatedAt": "2026-12-05T19:13:46.619Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Grote wateroverlast Rotterdam Alexandrium, winkels dicht op sinterklaaszaterdag",
-      "url": "https://nos.nl/l/2642398",
-      "summary": "Een aantal winkels in het Rotterdamse winkelcentrum Alexandrium is noodgedwongen dicht. Doordat de sprinklerinstallatie afging, stroomt het water over de vloer en de trappen. De politie heeft een deel van het winkelcentrum ontruimd.",
-      "publishedAt": "2026-12-05T12:55:47.000Z"
+      "title": "Man aangehouden na melding over mogelijke dreiging in trein bij Utrecht Centraal",
+      "url": "https://nos.nl/l/2642446",
+      "summary": "Bij station Utrecht Centraal zijn vanavond veel politieagenten ingezet na meldingen over een man die in een trein mensen zou hebben bedreigd met een wapen. De man is aangehouden.",
+      "publishedAt": "2026-12-05T17:47:20.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Drents landschap biedt weinig ruimte om te bouwen: 'Bij de Drentsche Aa mag bijna niets'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19003512/drents-landschap-biedt-weinig-ruimte-om-te-bouwen-bij-de-drentsche-aa-mag-bijna-niets",
-      "summary": "Mensen genoeg die in Drenthe willen (blijven) wonen, maar het is lastig om een huis te bouwen. Het Drentse landschap is goed beschermd. Natuur- en cultuurhistorische waarde dus",
-      "publishedAt": "2026-12-05T10:00:01.000Z"
+      "title": "Mooi Wark over 'Doodse stilte': 'Prachtig dat je na dit nummer een speld hoort vallen'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/18996096/mooi-wark-over-doodse-stilte-prachtig-dat-je-na-dit-nummer-een-speld-hoort-vallen",
+      "summary": "Doodse Stilte eindigde de afgelopen jaren bovenaan in de Drentse 1000. het nummer van Mooi Wark geeft mensen steun, leggen William Bossong en Bert Koops van de band uit",
+      "publishedAt": "2026-12-05T18:00:01.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "publishedAt": "2026-12-05T12:28:39.000Z"
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "publishedAt": "2026-12-05T18:08:07.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,20 +46,20 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Dierencrematorium weigert as mee te geven omdat baasjes niet betalen",
-      "url": "https://nos.nl/l/2642385",
-      "summary": "Dierencrematorium Zaanstad weigert steeds vaker om de as van gecremeerde katten of honden mee te geven aan de eigenaren. Het crematorium zegt geen andere keus te hebben, zolang de rekening voor de crematie niet wordt betaald",
-      "publishedAt": "2026-12-05T11:17:36.000Z"
+      "title": "Konvooi Venezolaanse oppositieleider Machado bekogeld",
+      "url": "https://nos.nl/l/2642437",
+      "summary": "Een konvooi auto's van de Venezolaanse oppositieleider María Corina Machado is aangevallen en bekogeld door aanhangers van oud-president Nicolas Maduro, zo melden Venezolaanse media en persbureau Reuters. Daarbij zou niemand gewond zijn geraakt.",
+      "publishedAt": "2026-12-05T17:00:58.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Steeds meer vermagerde egels bij opvang: gemeenten komen in actie",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19006536/steeds-meer-vermagerde-egels-bij-opvang-gemeenten-komen-in-actie",
-      "summary": "Het gaat niet goed met de egels in Nederland. In 30 jaar is de populatie bijna gehalveerd. Om de dieren te helpen, worden in Assen en Coevorden speciale egelstraten ingericht.",
-      "publishedAt": "2026-12-05T09:00:01.000Z"
+      "title": "Met heupen, 'attitude' en het publiek naar een wereldkampioenschap Linedance",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19003473/met-heupen-attitude-en-het-publiek-naar-een-wereldkampioenschap-linedance",
+      "summary": "In Assen strijden ruim 600 dansers om de wereldtitels op het WK linedancen, met stijlen van country tot funky en wals.",
+      "publishedAt": "2026-12-05T17:30:01.000Z"
     }
   ],
   "topics": [
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "publishedAt": "2026-12-05T01:29:08.000Z"
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "publishedAt": "2026-12-05T18:51:03.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Ook extra beveiliging is geen oplossing voor overlast veiligelanders in Ter Apel",
-      "url": "https://nos.nl/l/2642355"
+      "title": "Margriet de Moor (85), voor wie schrijven een late roeping was, overleden",
+      "url": "https://nos.nl/l/2642436"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Familie van Jan G. wil terug naar huis in Overasselt, stapt naar de rechter",
-      "url": "https://nos.nl/l/2642316"
+      "title": "Overasselt nuchter over mogelijke terugkeer familie Jan G.: 'We hebben geen keus'",
+      "url": "https://nos.nl/l/2642411"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "YouTube schrapt inkomsten voor volledig AI-gemaakte muziek of 'AI-slop'",
-      "url": "https://nos.nl/l/2642380"
+      "title": "Iran en VS houden elkaar in de houdgreep, Golfregio probeert escalatie te voorkomen",
+      "url": "https://nos.nl/l/2642431"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Voor het eerst een huwelijk tussen twee vrouwen erkend in conservatief Japan",
-      "url": "https://nos.nl/l/2642378"
+      "title": "Door nazi's gestolen archeologische schat terug naar Griekenland",
+      "url": "https://nos.nl/l/2642430"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Het geheime wapen van de groene specht in Marks Minuutje",
-      "url": "https://www.rtvdrenthe.nl/nieuws/18952014/het-geheime-wapen-van-de-groene-specht-in-marks-minuutje"
+      "title": "Reinder Hoekstra zwaait na 40 jaar af bij NMF Drenthe: 'Mijn familie bestond grotendeels uit boeren'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19007496/reinder-hoekstra-zwaait-na-40-jaar-af-bij-nmf-drenthe-mijn-familie-bestond-grotendeels-uit-boeren"
     }
   ]
 }
