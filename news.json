@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-06T13:29:24.043Z",
+  "generatedAt": "2026-12-06T19:15:14.650Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Minstens 72 doden en 1000 huizen verwoest door golf van geweld in Nigeria",
-      "url": "https://nos.nl/l/2642556",
-      "summary": "Bij aanvallen op gemeenschappen in centraal Nigeria afgelopen dagen zijn minstens 72 doden gevallen. Dat melden lokale autoriteiten en Amnesty International Nigeria.",
-      "publishedAt": "2026-12-06T13:11:44.000Z"
+      "title": "Veel onrust rond Friese derby, burgemeester laat uitspelen uit vrees voor meer ongeregeldheden",
+      "url": "https://nos.nl/l/2642632",
+      "summary": "De Friese derby tussen Heerenveen en SC Cambuur is vandaag overschaduwd door ernstige ongeregeldheden, zowel in het Abe Lenstra Stadion als daarbuiten. De wedstrijd werd twee keer stilgelegd nadat vuurwerk vanuit het uitvak van Cambuur op het veld terecht was gekomen.",
+      "publishedAt": "2026-12-06T19:08:14.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Geen Cooper-Love bij FC Emmen op bezoek in Almelo",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19009395/geen-cooper-love-bij-fc-emmen-op-bezoek-in-almelo",
-      "summary": "FC Emmen gaat op bezoek bij koploper Heracles Almelo De ploeg van Menno van Dam is al vijf duels zonder zege De aftrap is om 14.30 uur",
-      "publishedAt": "2026-12-06T13:24:06.000Z"
+      "title": "De Oranjerie stopt na volgend jaar met kerstfair: 'We worden allemaal ouder'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19006860/de-oranjerie-stopt-na-volgend-jaar-met-kerstfair-we-worden-allemaal-ouder",
+      "summary": "Sinterklaas is weer naar Spanje. Dat betekent dat de kerstperiode is aangebroken. Dit weekend is De Oranjerie in Zeijen omgetoverd tot een negentiende-eeuws Engels stadje.",
+      "publishedAt": "2026-12-06T19:08:14.000Z"
     },
     {
       "id": "bbc-1",
@@ -36,30 +36,30 @@
       "source": "The Guardian",
       "lang": "en",
       "label": null,
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 DecemberGet our breaking news email, free app or daily news podcastTwelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of…",
-      "publishedAt": "2026-12-06T11:01:20.000Z"
+      "title": "Australia lags behind Asian trading partners in electrification, report finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereMajor Asian economies that rely on fossil fuel imports are…",
+      "publishedAt": "2026-12-06T14:01:00.000Z"
     },
     {
       "id": "nos-2",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Meta verwijdert opnieuw 750.000 accounts van minderjarigen uit Australië",
-      "url": "https://nos.nl/l/2642554",
-      "summary": "Meta heeft sinds juli 750.000 accounts van minderjarigen uit Australië verwijderd. In totaal heeft het moederbedrijf van onder meer Facebook en Instagram dit jaar 1,5 miljoen accounts verwijderd, als gevolg van de nieuwe socialemediawet in het land.",
-      "publishedAt": "2026-12-06T13:00:38.000Z"
+      "title": "Met iPhones op hun voorhoofd maken Indiase fabrieksarbeiders hun eigen werk overbodig",
+      "url": "https://nos.nl/l/2642624",
+      "summary": "\"Robotica startup uit San Francisco, met een waarde van 150 miljoen dollar, zoekt een Indiaas team voor het verzamelen van data.\" De 21-jarige Iqbal Mohammad, uit Bangalore in India, zag meteen een kans toen deze tekst op zijn LinkedIn-profiel verscheen.",
+      "publishedAt": "2026-12-06T18:02:25.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Alex laat gamers door Beilen scheuren: 'Maar je kan hier geen mensen aanrijden'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19007088/alex-laat-gamers-door-beilen-scheuren-maar-je-kan-hier-geen-mensen-aanrijden",
-      "summary": "New York City, Los Angeles, Las Vegas, San Francisco. En Beilen hoort sinds kort ook in dit rijtje thuis, want Alex Bijmolt heeft Beilen nagebouwd in een game. Lekker rondstruinen in het dorp zonder naar buiten te gaan dus.",
-      "publishedAt": "2026-12-06T11:00:01.000Z"
+      "title": "KNMI waarschuwt voor dichte mist: code geel in Drenthe",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19010439/knmi-waarschuwt-voor-dichte-mist-code-geel-in-drenthe",
+      "summary": "De waarschuwing geldt tot 11 uur maandagochtend.",
+      "publishedAt": "2026-12-06T19:04:42.000Z"
     }
   ],
   "topics": [
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "publishedAt": "2026-12-05T20:22:40.000Z"
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "publishedAt": "2026-12-06T16:32:36.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "18-jarige voetganger overleden door aanrijding met trein bij station Nijkerk",
-      "url": "https://nos.nl/l/2642547"
+      "title": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
+      "url": "https://nos.nl/l/2642576"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Wie zijn de gemaskerde mannen die op de stoep stonden bij Jan G. in Overasselt?",
-      "url": "https://nos.nl/l/2642532"
+      "title": "18-jarige voetganger overleden door aanrijding met trein bij station Nijkerk",
+      "url": "https://nos.nl/l/2642547"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Israël doodt leider gewapende tak Hamas bij luchtaanval Gaza",
-      "url": "https://nos.nl/l/2642534"
+      "title": "Pakistan beschuldigt India van betrokkenheid bij dodelijke gijzeling in goudmijn",
+      "url": "https://nos.nl/l/2642613"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Rusland test grenzen van artikel 5 in Zwarte Zee, 'NAVO worstelt met reactie'",
-      "url": "https://nos.nl/l/2642506"
+      "title": "Nederlands cruiseschip vaart weer na 24 uur op een zandbank in Brazilië",
+      "url": "https://nos.nl/l/2642600"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "A28 tijdelijk dicht na ongeluk met auto en aanhanger",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19008789/a28-tijdelijk-dicht-na-ongeluk-met-auto-en-aanhanger"
+      "title": "Meppel stopt met luiers apart inzamelen: 'Geen capaciteit om het te verwerken'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19003200/meppel-stopt-met-luiers-apart-inzamelen-geen-capaciteit-om-het-te-verwerken"
     }
   ]
 }
