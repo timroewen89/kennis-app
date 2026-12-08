@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-08T15:29:44.494Z",
+  "generatedAt": "2026-12-08T22:21:31.784Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Systeem achter cadeaukaarten langer plat: 'We krijgen schrijnende berichten'",
-      "url": "https://nos.nl/l/2642900",
-      "summary": "Van de VVV-bon tot de boodschappenkaart voor minima. In ieder geval tot komend weekend zijn de kaarten niet te gebruiken vanwege een hack bij het bedrijf Intersolve.",
-      "publishedAt": "2026-12-08T14:33:03.000Z"
+      "title": "Veelgeprezen stripicoon Frank Miller overleden, 'bracht karakters tot leven'",
+      "url": "https://nos.nl/l/2642949",
+      "summary": "Stripicoon Frank Miller is op 69-jarige leeftijd overleden, meldt zijn familie op Instagram. De veelgeprezen stripmaker en tekenaar schreef de verhalen voor Batman: The Dark Knight Returns, Sin City, 300 en Daredevil.",
+      "publishedAt": "2026-12-08T21:52:14.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Schuur in Valthermond vliegt in brand",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19016358/schuur-in-valthermond-vliegt-in-brand",
-      "summary": "Aan het Noorderdiep in Valthermond is dinsdagmiddag brand uitgebroken in een schuur.",
-      "publishedAt": "2026-12-08T14:57:16.000Z"
+      "title": "Pensionado's bieden helpende hand tijdens eindejaarsdrukte in chocoladefabriek Hoogeveen",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19016448/pensionados-bieden-helpende-hand-tijdens-eindejaarsdrukte-in-chocoladefabriek-hoogeveen",
+      "summary": "\"De caravan stond weer in de stalling\" zegt Piet van der Vliet (73). \"En zo kan ik wat geld bij elkaar sprokkelen zodat we weer met de caravan weg kunnen.\"",
+      "publishedAt": "2026-12-08T19:30:28.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "publishedAt": "2026-12-08T15:00:06.000Z"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "publishedAt": "2026-12-08T17:47:05.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,20 +46,20 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Pro en Volt: afspraken met kabinet gemaakt over verlagen energierekening",
-      "url": "https://nos.nl/l/2642897",
-      "summary": "Pro en Volt zeggen afspraken met het kabinet te hebben gemaakt over het verlagen van de energierekening door huizen te verduurzamen. Door de afspraken kunnen de partijen de klimaatbegroting steunen en is er volgens hen daardoor een meerderheid in zicht voor de begroting.",
-      "publishedAt": "2026-12-08T14:15:02.000Z"
+      "title": "Tweede Kamer wil sneller verbod op neonazistische groeperingen",
+      "url": "https://nos.nl/l/2642948",
+      "summary": "De Tweede Kamer wil dat het makkelijker wordt om gewelddadige neonazistische groeperingen te verbieden. Ook moet er een onderzoek komen of tekens en symbolen van verboden organisaties strafbaar kunnen worden.",
+      "publishedAt": "2026-12-08T21:39:27.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Mogelijk tientallen banen erbij in Veenkoloniën door bouw van nieuwe fabriek",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19015923/mogelijk-tientallen-banen-erbij-in-veenkolonien-door-bouw-van-nieuwe-fabriek",
-      "summary": "Er komt waarschijnlijk een nieuwe fabriek in Ter Apelkanaal die voor tientallen banen moet zorgen",
-      "publishedAt": "2026-12-08T14:45:27.000Z"
+      "title": "Kerstboomverkoper Rolf uit Hijken levert twintig jaar oude boom voor Scrooge Live: 'Daar ben ik trots op'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19010097/kerstboomverkoper-rolf-uit-hijken-levert-twintig-jaar-oude-boom-voor-scrooge-live-daar-ben-ik-trots-op",
+      "summary": "De kerstboom staat nu nog op de kwekerij van Rolf Dol in Hijken, maar vanaf volgende week pronkt hij in Diever. Daar vormt de boom het decor voor de opnames van Scrooge Live.",
+      "publishedAt": "2026-12-08T19:00:02.000Z"
     }
   ],
   "topics": [
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "publishedAt": "2026-12-08T15:01:22.000Z"
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "publishedAt": "2026-12-08T20:32:13.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Gewonde bij nieuw waterstoflek in havengebied Rotterdam, gevaar geweken",
-      "url": "https://nos.nl/l/2642888"
+      "title": "Oekraïense Damsteker heeft PTSS en is verminderd toerekeningsvatbaar",
+      "url": "https://nos.nl/l/2642942"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Politie doorzoekt opnieuw woning Jan G. op eerste dag rechtszaak Overasselt",
-      "url": "https://nos.nl/l/2642870"
+      "title": "Zoektocht naar nieuwe burgemeester Terschelling gestaakt, kandidaten ongeschikt",
+      "url": "https://nos.nl/l/2642941"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Qatar bemiddelt steeds vaker, ook studenten worden klaargestoomd",
-      "url": "https://nos.nl/l/2642892"
+      "title": "New York Times tegen AI-bedrijf: 'Auteursrecht staat op de helling'",
+      "url": "https://nos.nl/l/2642946"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Meerdere doden bij Pakistaanse luchtaanvallen op Afghanistan",
-      "url": "https://nos.nl/l/2642889"
+      "title": "Na AI-bedrijven waarschuwt ook Microsoft-topman voor gevaren van AI",
+      "url": "https://nos.nl/l/2642943"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Man uit Vries verdacht van seksueel misbruik in auto: 'Slachtoffer werd laveloos gevonden'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19016223/man-uit-vries-verdacht-van-seksueel-misbruik-in-auto-slachtoffer-werd-laveloos-gevonden"
+      "title": "Assen opnieuw decor van 'kunstroof'? 'Beeld is met slijptollen van de sokkel gehaald'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19012047/assen-opnieuw-decor-van-kunstroof-beeld-is-met-slijptollen-van-de-sokkel-gehaald"
     }
   ]
 }
