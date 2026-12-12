@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T20:52:55.026Z",
+  "generatedAt": "2026-12-12T04:09:15.495Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "JK Rowling slaat première nieuwe Harry Potter-serie over",
-      "url": "https://nos.nl/l/2643417",
-      "summary": "De Britse schrijfster JK Rowling komt niet naar de première van de nieuwe Harry Potter-serie. Dat bevestigt een bron binnen HBO aan The Hollywood Reporter.",
-      "publishedAt": "2026-12-11T20:22:25.000Z"
+      "title": "Anthony Joshua wint 'Battle of Britain' op punten van Tyson Fury",
+      "url": "https://nos.nl/l/2643435",
+      "summary": "Anthony Joshua heeft in Cardiff het langverwachte boksgevecht tegen zijn landgenoot Tyson Fury op punten gewonnen. Joshua mag zich nu drievoudig wereldkampioen bij de zwaargewichten noemen.",
+      "publishedAt": "2026-12-12T03:39:22.000Z"
     },
     {
       "id": "rtvdrenthe-1",
@@ -26,10 +26,10 @@
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "publishedAt": "2026-12-11T18:47:24.000Z"
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "publishedAt": "2026-12-11T22:08:16.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,10 +46,10 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Aantal eboladoden loopt snel op door geweld in Oost-Congo",
-      "url": "https://nos.nl/l/2643412",
-      "summary": "Het aantal doden als gevolg van het ebolavirus in Congo is sinds vorige maand hard gestegen. Inmiddels zijn er bijna 6500 doden. Op 15 november waren dat er nog 5500.",
-      "publishedAt": "2026-12-11T20:03:02.000Z"
+      "title": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
+      "url": "https://nos.nl/l/2643434",
+      "summary": "Mogelijk zwijgen de wapens enkele dagen rond Kerstmis en Nieuwjaar in Oekraïne. President Trump zegt dat met de leiders van Rusland en Oekraïne te hebben afgesproken.",
+      "publishedAt": "2026-12-12T02:06:09.000Z"
     },
     {
       "id": "rtvdrenthe-2",
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "publishedAt": "2026-12-11T16:10:27.000Z"
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z"
     }
   ],
   "brief": [
@@ -89,29 +89,29 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
-      "url": "https://nos.nl/l/2643384"
+      "title": "Raalte improviseert tijdens stroomstoring: 'Tap werkt en lampen staan aan'",
+      "url": "https://nos.nl/l/2643427"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Ook leden FNV en CNV stemmen in met cao streekvervoer",
-      "url": "https://nos.nl/l/2643369"
+      "title": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
+      "url": "https://nos.nl/l/2643384"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Marine VK oefent met onbemande mijnenjagers die Straat van Hormuz veiliger moeten maken",
-      "url": "https://nos.nl/l/2643408"
+      "title": "Aanslag op islamitisch centrum VS, doodgeschoten dader droeg hakenkruis",
+      "url": "https://nos.nl/l/2643433"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "'Koning Bibi' van troon gestoten, maar Netanyahu verdwijnt niet van politiek toneel",
-      "url": "https://nos.nl/l/2643406"
+      "title": "Studentenprotesten in Iran na sluiting universiteiten om energietekort",
+      "url": "https://nos.nl/l/2643429"
     },
     {
       "id": "drenthe-5",
