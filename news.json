@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T00:22:20.370Z",
+  "generatedAt": "2026-12-16T05:00:19.863Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Baby overleden na aanval door wasbeer in illegale kinderopvang Florida",
-      "url": "https://nos.nl/l/2644098",
-      "summary": "Een baby van vier maanden oud is afgelopen maandag in de Amerikaanse staat Florida overleden nadat ze werd gebeten door een wasbeer. De aanval vond plaats in een illegaal kinderdagverblijf. De twee eigenaren van de opvang, een echtpaar, zijn aangehouden.",
-      "publishedAt": "2026-12-16T00:10:28.000Z"
+      "title": "Dodental explosie Indiase kolenmijn loopt op naar achttien",
+      "url": "https://nos.nl/l/2644101",
+      "summary": "In het oosten India is het aantal doden na een explosie in een kolenmijn opgelopen tot achttien. Dat hebben de Indiase autoriteiten bekend gemaakt. Er zouden ook nog vijftig mijnwerkers vast zitten onder de grond.",
+      "publishedAt": "2026-12-16T04:15:49.000Z"
     },
     {
       "id": "rtvdrenthe-1",
@@ -26,30 +26,30 @@
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "publishedAt": "2026-12-15T21:32:38.000Z"
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "publishedAt": "2026-12-16T04:49:00.000Z"
     },
     {
       "id": "guardian-1",
       "source": "The Guardian",
       "lang": "en",
       "label": null,
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights",
-      "publishedAt": "2026-12-15T05:00:12.000Z"
+      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct",
+      "publishedAt": "2026-12-15T17:31:49.000Z"
     },
     {
       "id": "nos-2",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
-      "url": "https://nos.nl/l/2644093",
-      "summary": "Aanklagers in de Amerikaanse staat Minnesota hebben de agent die in januari een demonstrant doodschoot aangeklaagd voor moord. Het is onduidelijk waar de agent nu is. Verwacht wordt dat hij zich niet zelf zal melden. Daarom is een arrestatiebevel voor het hele land van kracht.",
-      "publishedAt": "2026-12-15T22:28:19.000Z"
+      "title": "NYT: Nvidia-topman gaf in hoorzitting meer affaires met buitenlandse vrouwen toe",
+      "url": "https://nos.nl/l/2644100",
+      "summary": "Nvidia-topman Jensen Huang heeft toegegeven dat hij meerdere affaires met buitenlandse vrouwen heeft gehad. Hij zou dit hebben opgebiecht tijdens een besloten hoorzitting in het Amerikaanse congres begin december.",
+      "publishedAt": "2026-12-16T02:50:27.000Z"
     },
     {
       "id": "rtvdrenthe-2",
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "publishedAt": "2026-12-15T23:48:41.000Z"
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "publishedAt": "2026-12-16T03:42:00.000Z"
     }
   ],
   "brief": [
@@ -103,15 +103,15 @@
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Britse premier in verlegenheid door uitlekken memo van ambassadeur in VS",
-      "url": "https://nos.nl/l/2644091"
+      "title": "G20-top in achtertuin Trump legt verdeeldheid over Oekraïne, klimaat en AI bloot",
+      "url": "https://nos.nl/l/2644099"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Bijna 300 doden bij offensief tegen bendes in Haïti, VN bezorgd over burgers",
-      "url": "https://nos.nl/l/2644088"
+      "title": "Baby overleden na aanval door wasbeer in illegale kinderopvang Florida",
+      "url": "https://nos.nl/l/2644098"
     },
     {
       "id": "drenthe-5",
