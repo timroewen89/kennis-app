@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-16T05:00:19.863Z",
+  "generatedAt": "2026-12-16T15:23:39.390Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Dodental explosie Indiase kolenmijn loopt op naar achttien",
-      "url": "https://nos.nl/l/2644101",
-      "summary": "In het oosten India is het aantal doden na een explosie in een kolenmijn opgelopen tot achttien. Dat hebben de Indiase autoriteiten bekend gemaakt. Er zouden ook nog vijftig mijnwerkers vast zitten onder de grond.",
-      "publishedAt": "2026-12-16T04:15:49.000Z"
+      "title": "AfD in Saksen-Anhalt zet mes in publieke omroep, verdragen worden opgezegd",
+      "url": "https://nos.nl/l/2644188",
+      "summary": "Het deelstaatparlement van Saksen-Anhalt heeft ingestemd met de omstreden omroepplannen van de AfD, die sinds vorige week een minderheidsregering vormt in de Oost-Duitse deelstaat.",
+      "publishedAt": "2026-12-16T15:03:00.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Straat in Assen afgesloten na vondst rugtas",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19039527/straat-in-assen-afgesloten-na-vondst-rugtas",
-      "summary": "Er is een rugzak gevonden aan de Mr. Groen van Prinsterlaan in Assen. Wat er in de rugzak zit is niet bekend, maar de politie heeft de straat afgezet.",
-      "publishedAt": "2026-12-15T21:32:26.000Z"
+      "title": "Inwoners gaan minstens één keer in de vier jaar politiek van advies voorzien",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19041435/inwoners-gaan-minstens-een-keer-in-de-vier-jaar-politiek-van-advies-voorzien",
+      "summary": "Het burgerberaad krijgt een vervolg. In de vier jaar na de Provinciale Statenverkiezingen van maart wordt het sowieso één keer ingezet door de Drentse politiek.",
+      "publishedAt": "2026-12-16T15:00:02.000Z"
     },
     {
       "id": "bbc-1",
@@ -28,60 +28,60 @@
       "label": null,
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "publishedAt": "2026-12-16T04:49:00.000Z"
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "publishedAt": "2026-12-16T10:02:36.000Z"
     },
     {
       "id": "guardian-1",
       "source": "The Guardian",
       "lang": "en",
       "label": null,
-      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct",
-      "publishedAt": "2026-12-15T17:31:49.000Z"
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year",
+      "publishedAt": "2026-12-16T11:01:36.000Z"
     },
     {
       "id": "nos-2",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "NYT: Nvidia-topman gaf in hoorzitting meer affaires met buitenlandse vrouwen toe",
-      "url": "https://nos.nl/l/2644100",
-      "summary": "Nvidia-topman Jensen Huang heeft toegegeven dat hij meerdere affaires met buitenlandse vrouwen heeft gehad. Hij zou dit hebben opgebiecht tijdens een besloten hoorzitting in het Amerikaanse congres begin december.",
-      "publishedAt": "2026-12-16T02:50:27.000Z"
+      "title": "Meubelstoffeerder voorkomt per toeval poging tot phishing oudere man",
+      "url": "https://nos.nl/l/2644187",
+      "summary": "Een meubelstoffeerder die in Rockanje bij het verkeerde huis aanbelde, voorkwam daarmee dat de bewoner werd opgelicht. De man stond op het punt om geld over te maken naar criminelen.",
+      "publishedAt": "2026-12-16T14:42:32.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Voetganger aangereden op kruising in Roden",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19039254/voetganger-aangereden-op-kruising-in-roden",
-      "summary": "Een voetganger is aangereden door een auto in Roden. Het incident gebeurde op de kruising van de Hofstedenlaan en de Havezathenlaan. De voetganger is meegenomen naar het ziekenhuis.",
-      "publishedAt": "2026-12-15T19:40:39.000Z"
+      "title": "Papieren waarheid: meeste daklozen melden zich in Emmen",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19039713/papieren-waarheid-meeste-daklozen-melden-zich-in-emmen",
+      "summary": "In Emmen wordt een relatief hoog aantal daklozen geregistreerd in de opvang. Dat zijn - gerelateerd aan het aantal inwoners - de hoogste cijfers in het Noorden",
+      "publishedAt": "2026-12-16T12:00:01.000Z"
     }
   ],
   "topics": [
     {
       "id": "tech",
-      "source": "NOS",
-      "lang": "nl",
+      "source": "BBC News",
+      "lang": "en",
       "label": "Tech",
-      "title": "Reuters: Nvidia pauzeert leveringen chips aan Chinese bedrijven",
-      "url": "https://nos.nl/l/2643894",
-      "summary": "Chipmaker Nvidia heeft de export van vier soorten AI-chips naar China opgeschort, melden bronnen van persbureau Reuters. Hoewel de chips volgens Amerikaanse regels geëxporteerd mogen worden, gebeurt dat in ieder geval deze maand niet.",
-      "publishedAt": "2026-12-15T07:10:44.000Z"
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "publishedAt": "2026-12-16T14:46:00.000Z"
     },
     {
       "id": "ai",
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "publishedAt": "2026-12-16T03:42:00.000Z"
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Marianne Thieme voorgedragen als nieuwe burgemeester van Renkum",
-      "url": "https://nos.nl/l/2644083"
+      "title": "Opnieuw stopt Amsterdam met jeugdzorgclub, jongeren worden overgeplaatst",
+      "url": "https://nos.nl/l/2644189"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Verdriet om doodgestoken Abi (17) bij school Dordrecht: 'Dit mag niet gebeuren'",
-      "url": "https://nos.nl/l/2644061"
+      "title": "Gegevens van 148.000 klanten VodafoneZiggo op straat na cyberaanval",
+      "url": "https://nos.nl/l/2644175"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "G20-top in achtertuin Trump legt verdeeldheid over Oekraïne, klimaat en AI bloot",
-      "url": "https://nos.nl/l/2644099"
+      "title": "Burnham wil dat elk huishouden 150 pond betaalt voor BBC: 'Belangrijker dan ooit'",
+      "url": "https://nos.nl/l/2644169"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Baby overleden na aanval door wasbeer in illegale kinderopvang Florida",
-      "url": "https://nos.nl/l/2644098"
+      "title": "Partij Le Pen wil naar eerbetoon Holocaustoverlevende, familie blijft mogelijk weg",
+      "url": "https://nos.nl/l/2644164"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Ruim 2,5 miljoen euro voor duurzame stations: 'Zo maken we overstap naar schoon vrachtverkeer makkelijker'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19038480/ruim-2-5-miljoen-euro-voor-duurzame-stations-zo-maken-we-overstap-naar-schoon-vrachtverkeer-makkelijker"
+      "title": "Verdachte (32) met skimasker twee weken na steekpartij in Assen opgepakt",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19040982/verdachte-32-met-skimasker-twee-weken-na-steekpartij-in-assen-opgepakt"
     }
   ]
 }
