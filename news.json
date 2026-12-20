@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-20T10:08:26.515Z",
+  "generatedAt": "2026-12-20T16:06:20.284Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "VS valt opnieuw boot aan in Caribisch gebied, vier doden",
-      "url": "https://nos.nl/l/2644743",
-      "summary": "Opnieuw hebben de Verenigde Staten een boot aangevallen in de Caribische Zee. Bij de luchtaanval werden vier mensen gedood, meldt het Amerikaanse Zuidelijke Commando op X.",
-      "publishedAt": "2026-12-20T08:46:26.000Z"
+      "title": "Doden en gewonden bij beschieting rond protest Hezbollah-aanhangers in Beiroet",
+      "url": "https://nos.nl/l/2644792",
+      "summary": "Bij een beschieting in de Libanese hoofdstad Beiroet rond een demonstratie van aanhangers van Hezbollah zijn twee mensen om het leven gekomen en meerdere gewonden gevallen. De dader is aangehouden. Het motief van de schutter is nog onduidelijk.",
+      "publishedAt": "2026-12-20T15:56:53.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Wakker Nijeveen na 25 jaar een laatste keer op podium: 'Tijd om de boel eens goed op te schudden'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19050057/wakker-nijeveen-na-25-jaar-een-laatste-keer-op-podium-tijd-om-de-boel-eens-goed-op-te-schudden",
-      "summary": "In de oliebollenconference neemt het cabaretgezelschap de laatste 25 jaar alles en iedereen rondom Nijeveen op de hak.",
-      "publishedAt": "2026-12-20T08:00:02.000Z"
+      "title": "Wat is er tijdens de kerstvakantie te doen in Drenthe?",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19048071/wat-is-er-tijdens-de-kerstvakantie-te-doen-in-drenthe",
+      "summary": "De feestdagen staan voor de deur en dat betekent dat de kerstvakantie ook is begonnen. Wat is er de komende twee weken allemaal te doen in Drenthe?",
+      "publishedAt": "2026-12-20T15:00:02.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "publishedAt": "2026-12-20T09:24:29.000Z"
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "publishedAt": "2026-12-20T15:59:49.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,20 +46,20 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Politie ontruimt nachtclub Den Haag vanwege 'grimmige sfeer'",
-      "url": "https://nos.nl/l/2644740",
-      "summary": "De politie in Den Haag heeft vannacht een einde gemaakt aan een feest in een nachtclub. Dat gebeurde volgens de politie omdat er \"een grimmige sfeer\" was.",
-      "publishedAt": "2026-12-20T08:00:51.000Z"
+      "title": "Man in Berlijn opgepakt die mogelijk aanslag op kerstmarkt wilde plegen",
+      "url": "https://nos.nl/l/2644784",
+      "summary": "In de Duitse hoofdstad Berlijn is een 23-jarige man gearresteerd en preventief vastgezet. Hij wordt verdacht van het voorbereiden van een terroristische aanslag op een kerstmarkt.",
+      "publishedAt": "2026-12-20T15:06:17.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Ben (81) leeft zijn laatste weken in een hospice: 'Kies ervoor om van het positieve uit te gaan'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19006170/ben-81-leeft-zijn-laatste-weken-in-een-hospice-kies-ervoor-om-van-het-positieve-uit-te-gaan",
-      "summary": "De 81-jarige Ben woont sinds een aantal weken in het Willem de Boer Huis in Hoogeveen, waar hij de laatste periode van zijn leven beleeft.",
-      "publishedAt": "2026-12-20T06:00:02.000Z"
+      "title": "Geen ufo, maar gasballon boven Drenthe: 'moest even aan een oud verhaal denken'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19051332/geen-ufo-maar-gasballon-boven-drenthe-moest-even-aan-een-oud-verhaal-denken",
+      "summary": "Geen ufo, maar gasballon boven Drenthe: 'moest even aan wilde verhalen denken'",
+      "publishedAt": "2026-12-20T13:25:37.000Z"
     }
   ],
   "topics": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Parool: man opgepakt in Marokko, mogelijk betrokken bij aansturing aanval Overasselt",
-      "url": "https://nos.nl/l/2644720"
+      "title": "Politie ontruimt nachtclub Den Haag vanwege 'grimmige sfeer'",
+      "url": "https://nos.nl/l/2644740"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "3FM Serious Request haalt na één dag ruim 4,2 miljoen op voor Brandwonden Stichting",
-      "url": "https://nos.nl/l/2644701"
+      "title": "Parool: man opgepakt in Marokko, mogelijk betrokken bij aansturing aanval Overasselt",
+      "url": "https://nos.nl/l/2644720"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Chinese auto-industrie rukt op, Europa zoekt naar een antwoord",
-      "url": "https://nos.nl/l/2644726"
+      "title": "Dit jaar 42 executies in de VS, maar draagvlak op dieptepunt",
+      "url": "https://nos.nl/l/2644783"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Negen mensen in Jordanië opgehangen, onder wie daders aanslag op kerk",
-      "url": "https://nos.nl/l/2644723"
+      "title": "Zeker vier doden bij Russische aanvallen op Oekraïne, Krimbrug weer geraakt",
+      "url": "https://nos.nl/l/2644768"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "'Je kunt wolven schieten, maar ze komen altijd terug': wetenschappers over het nut van afschot",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19000293/je-kunt-wolven-schieten-maar-ze-komen-altijd-terug-wetenschappers-over-het-nut-van-afschot"
+      "title": "Bewoners Eleveld voelen zich onveiliger na beving: tijd voor Drentse shakemaps",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19050852/bewoners-eleveld-voelen-zich-onveiliger-na-beving-tijd-voor-drentse-shakemaps"
     }
   ]
 }
