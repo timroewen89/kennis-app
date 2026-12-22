@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-22T11:36:49.469Z",
+  "generatedAt": "2026-12-22T17:57:23.277Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Sarcofagen en amuletten opgegraven van zoon Egyptische farao Ramses II",
-      "url": "https://nos.nl/l/2644990",
-      "summary": "Archeologen hebben in Egypte een grafschacht en diverse kamers met spullen ontdekt die in verband worden gebracht met de zoon van farao Ramses II.",
-      "publishedAt": "2026-12-22T11:16:16.000Z"
+      "title": "Twee militairen vervolgd voor verwoestende brand in kazerne Wezep",
+      "url": "https://nos.nl/l/2645043",
+      "summary": "Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as legde. Het duo wordt verdacht van brand door schuld, laat een woordvoerder weten.",
+      "publishedAt": "2026-12-22T17:35:36.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Evert ten Napel ontvangt Theo Koomen Oeuvre Award: 'Tjonge jonge jonge, wat mooi'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19056672/evert-ten-napel-ontvangt-theo-koomen-oeuvre-award-tjonge-jonge-jonge-wat-mooi",
-      "summary": "Evert ten Napel uit Klazienaveen is gisteren onderscheiden met de Ere Theo Koomen Oeuvre Award. Hij krijgt de prijs voor zijn indrukwekkende carrière als sportverslaggever bij de NOS en zijn jarenlange inzet als juryvoorzitter van de Theo Koomen Award.",
-      "publishedAt": "2026-12-22T10:58:29.000Z"
+      "title": "'Een kerstboom vol liefde' voor overleden kinderen op begraafplaats in Emmen",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19057482/een-kerstboom-vol-liefde-voor-overleden-kinderen-op-begraafplaats-in-emmen",
+      "summary": "\"Hartverwarmend\", zo omschrijft Tiffany de vele reacties op haar initiatief. Nadat de bomen op het kinderhofje van begraafplaats Oeverse Bos in Emmen werden gekapt, besloot ze samen met een andere moeder een kerstboom te plaatsen.",
+      "publishedAt": "2026-12-22T17:07:58.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "publishedAt": "2026-12-22T06:54:51.000Z"
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "publishedAt": "2026-12-22T15:18:27.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,42 +46,42 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Nieuwe regering in Israël wil imago herstellen, voor Palestijnen verandert er weinig",
-      "url": "https://nos.nl/l/2644987",
-      "summary": "De nieuwe Israëlische premier Gadi Eisenkot gaat vandaag voor het eerst op bezoek bij de Amerikaanse president Donald Trump. De twee leiders ontmoeten elkaar op Trumps golfresort Mar-a-Lago in Florida. De verwachting is dat het flitsbezoek voor beide partijen een succes zal zijn.",
-      "publishedAt": "2026-12-22T11:01:13.000Z"
+      "title": "Voor 50.000 euro aan Pokémonkaarten gestolen in Coevorden: 'Gerichte inbraak'",
+      "url": "https://nos.nl/l/2645038",
+      "summary": "Bij een inbraak in een winkel in het centrum van Coevorden is voor meer dan 50.000 euro aan Pokémonkaarten buitgemaakt. Dat zegt de eigenaar van de winkel tegen RTV Drenthe.",
+      "publishedAt": "2026-12-22T17:06:29.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Remi uit Schoonoord wil zoveel mogelijk mensen aan het wandelen krijgen met stapuari",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19056084/remi-uit-schoonoord-wil-zoveel-mogelijk-mensen-aan-het-wandelen-krijgen-met-stapuari",
-      "summary": "Remi Hindriks uit Schoonoord spoort iedereen aan om van januari stapuari te maken. De eerste maand van het nieuwe jaar komt daarmee in het teken te staan van wandelen.",
-      "publishedAt": "2026-12-22T09:58:53.000Z"
+      "title": "Huis drie maanden dicht in Assen na explosie en beschieting, politie plaatst camera's",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19057368/huis-drie-maanden-dicht-in-assen-na-explosie-en-beschieting-politie-plaatst-cameras",
+      "summary": "De gemeente Assen sluit een huis aan de J.W. Albardastraat in Assen. In de wijk rondom de straat zijn politiecamera's geplaatst na een reeks van incidenten",
+      "publishedAt": "2026-12-22T15:54:49.000Z"
     }
   ],
   "topics": [
     {
       "id": "tech",
-      "source": "NOS",
-      "lang": "nl",
+      "source": "BBC News",
+      "lang": "en",
       "label": "Tech",
-      "title": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
-      "url": "https://nos.nl/l/2644903",
-      "summary": "Een van de moordopdrachten waarvoor in september een 24-jarige Nederlandse hacker is aangehouden was gericht tegen een onderzoeker die tot deze maand voor Google werkte. Dat maakte het Openbaar Ministerie vandaag bekend in de rechtbank Rotterdam.",
-      "publishedAt": "2026-12-21T14:24:09.000Z"
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "publishedAt": "2026-12-22T17:21:29.000Z"
     },
     {
       "id": "ai",
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "publishedAt": "2026-12-21T21:55:48.000Z"
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "publishedAt": "2026-12-22T16:41:50.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Hack bij advocatenkantoor NautaDutilh op Amsterdamse Zuidas",
-      "url": "https://nos.nl/l/2644974"
+      "title": "Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren",
+      "url": "https://nos.nl/l/2645034"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Kruiswaterbrug in A7 bij Bolsward weer open, geen overbelasting",
-      "url": "https://nos.nl/l/2644970"
+      "title": "Presentator Jeroen Pauw ernstig gewond bij ongeluk, voorlopig niet op tv",
+      "url": "https://nos.nl/l/2645024"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Merz blokkeert onderzoek naar AfD-verbod, 'geeft verkeerde boodschap af'",
-      "url": "https://nos.nl/l/2644977"
+      "title": "150 euro boete of 2 dagen cel voor Oostenrijker die vroege wekker te hard liet afgaan",
+      "url": "https://nos.nl/l/2645027"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "VN-topfunctie nog niet ingevuld, Catherine Pollard voorgedragen als interim",
-      "url": "https://nos.nl/l/2644972"
+      "title": "Nederlander van 21 gepakt voor reeks plofkraken in Duitsland",
+      "url": "https://nos.nl/l/2645023"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Dijken geplaagd door muizen, maar totale graafschade neemt af",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19055436/dijken-geplaagd-door-muizen-maar-totale-graafschade-neemt-af"
+      "title": "Alle incidenten in 2026 met wolven doen wat met publieke opinie: 'Meer tegen- dan voorstanders'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19040433/alle-incidenten-in-2026-met-wolven-doen-wat-met-publieke-opinie-meer-tegen-dan-voorstanders"
     }
   ]
 }
