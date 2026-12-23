@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-23T11:28:41.244Z",
+  "generatedAt": "2026-12-23T17:53:19.361Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "'Amerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones'",
-      "url": "https://nos.nl/l/2645112",
-      "summary": "Amerikaanse inlichtingendiensten hebben Nvidia-chips gevonden in Iraanse drones die dit jaar Amerikaanse bases in het Midden-Oosten aanvielen. Dat schrijft The New York Times.",
-      "publishedAt": "2026-12-23T11:26:39.000Z"
+      "title": "Zeldzame sportauto crasht in Lelystad, bestuurder ernstig gewond",
+      "url": "https://nos.nl/l/2645156",
+      "summary": "Een bestuurder van een zeldzame sportauto is vanmiddag in Lelystad ernstig gewond geraakt bij een eenzijdig ongeluk. De bestuurder reed in een zogenoemde supercar, een zeer snelle en aerodynamische auto van het merk Donkervoort, die in Lelystad worden gebouwd.",
+      "publishedAt": "2026-12-23T17:25:15.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Actie gevraagd om toestand De Mussels: 'Van de strook is haast niks meer over'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19053930/actie-gevraagd-om-toestand-de-mussels-van-de-strook-is-haast-niks-meer-over",
-      "summary": "Dorpsbelangen Dwingeloo doet een beroep op de gemeente Westerveld over de verkeersveiligheid op De Mussels.",
-      "publishedAt": "2026-12-23T05:00:02.000Z"
+      "title": "Nieuwe motor van Paul uit Gieten binnen een dag gestolen uit bedrijfsloods",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19059975/nieuwe-motor-van-paul-uit-gieten-binnen-een-dag-gestolen-uit-bedrijfsloods",
+      "summary": "Bij een inbraak in een bedrijfspand aan de Steenkamp in Gieten zijn dit weekend twee enduromotoren gestolen.",
+      "publishedAt": "2026-12-23T16:02:26.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "publishedAt": "2026-12-23T10:54:54.000Z"
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "publishedAt": "2026-12-23T13:37:26.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,20 +46,20 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Hollywoodsterren staan stil bij overlijden van 'no nonsense' Clint Eastwood",
-      "url": "https://nos.nl/l/2645111",
-      "summary": "Tientallen Hollywoodsterren en andere beroemdheden roemen op sociale media het werk van Clint Eastwood. De Amerikaanse acteur, regisseur en filmproducent overleed gisteren op 96-jarige leeftijd.",
-      "publishedAt": "2026-12-23T11:00:00.000Z"
+      "title": "Internationaal Strafhof: 'We moeten gaan bankieren bij een centrale bank' door sancties VS",
+      "url": "https://nos.nl/l/2645155",
+      "summary": "Het Internationaal Strafhof hoopt te gaan bankieren bij een centrale bank in de EU nu commerciële banken zich terugtrekken vanwege Amerikaanse sancties tegen het Strafhof.",
+      "publishedAt": "2026-12-23T17:20:00.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Geen examen, geen handboeien: boa's in Assen mogen al bijna een jaar geen handboeien gebruiken",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19045110/geen-examen-geen-handboeien-boas-in-assen-mogen-al-bijna-een-jaar-geen-handboeien-gebruiken",
-      "summary": "Boa’s in Assen lopen al bijna een jaar zonder handboeien. Door een tekort aan examencapaciteit kunnen ze hun verplichte hercertificering niet halen.",
-      "publishedAt": "2026-12-23T05:00:02.000Z"
+      "title": "Wolf in Exloo vertoont 'onwenselijk gedrag', tientallen camera's proberen dier op beeld te vangen",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19058556/wolf-in-exloo-vertoont-onwenselijk-gedrag-tientallen-cameras-proberen-dier-op-beeld-te-vangen",
+      "summary": "In juni zou het dier de schaapskudde in zijn gekomen. \"Een waakhond heeft hem weggejaagd en daardoor was er geen schade, maar de schrik zit er goed in\", schrijft een ambtenaar in een e-mail.",
+      "publishedAt": "2026-12-23T15:01:56.000Z"
     }
   ],
   "topics": [
@@ -68,20 +68,20 @@
       "source": "BBC News",
       "lang": "en",
       "label": "Tech",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "publishedAt": "2026-12-23T09:57:01.000Z"
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z"
     },
     {
       "id": "ai",
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "publishedAt": "2026-12-22T21:13:30.000Z"
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "publishedAt": "2026-12-23T16:43:29.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Politie pakt mannen op na vondst van twee lichamen in Rotterdams huis",
-      "url": "https://nos.nl/l/2645110"
+      "title": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
+      "url": "https://nos.nl/l/2645154"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Oud-voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar cel",
-      "url": "https://nos.nl/l/2645108"
+      "title": "Zes mannen, onder wie twee uit Sierra Leone, aangehouden om drugshandel",
+      "url": "https://nos.nl/l/2645127"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Studentenlijst Servië draagt voormalig hoofd nationale bank voor als premier",
-      "url": "https://nos.nl/l/2645103"
+      "title": "Diep in Finland halen straaljagers voor het eerst vermoedelijke drone neer",
+      "url": "https://nos.nl/l/2645150"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Rode Kruis organiseerde in 2026 meer hulpacties dan ooit",
-      "url": "https://nos.nl/l/2645091"
+      "title": "Prominente Hongkongse activist Jimmy Lai opgenomen in ziekenhuis",
+      "url": "https://nos.nl/l/2645146"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Fietser gewond bij botsing met stilstaande vrachtwagen",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19057815/fietser-gewond-bij-botsing-met-stilstaande-vrachtwagen"
+      "title": "Inwoner van Borger moet ruim hectare aan gekapte bomen herplanten",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19058844/inwoner-van-borger-moet-ruim-hectare-aan-gekapte-bomen-herplanten"
     }
   ]
 }
