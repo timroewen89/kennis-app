@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-26T16:50:21.271Z",
+  "generatedAt": "2026-12-27T11:10:08.560Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Opnieuw mensen verdrukt in Nigeria, slachtoffers wilden gratis eten ophalen",
-      "url": "https://nos.nl/l/2645429",
-      "summary": "In Centraal-Nigeria zijn vandaag minstens twintig doden gevallen door drukte bij een voedseldistributiepunt. Vanwege kerst werd er gratis eten uitgedeeld. Zeker twintig vrouwen zijn in de chaos verdrukt, melden de lokale autoriteiten.",
-      "publishedAt": "2026-12-26T16:16:15.000Z"
+      "title": "Nederland stevent af op recordexport stroom, België dit jaar grootafnemer",
+      "url": "https://nos.nl/l/2645478",
+      "summary": "Het jaar is nog niet voorbij, maar nu is al duidelijk dat Nederland dit jaar een recordhoeveelheid stroom zal uitvoeren. Ruim 10 procent van alle opgewekte stroom ging in 2026 naar het buitenland.",
+      "publishedAt": "2026-12-27T10:51:51.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Meerdere gewonden bij botsing tussen auto's in De Krim",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19065018/meerdere-gewonden-bij-botsing-tussen-autos-in-de-krim",
-      "summary": "Het ongeluk gebeurde op de Hoofdweg in De Krim, waar de auto's elkaar uit beide richtingen tegemoet reden.",
-      "publishedAt": "2026-12-26T16:05:49.000Z"
+      "title": "Op de weg of op het water: welke voertuigen betalen wegenbelasting?",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19053480/op-de-weg-of-op-het-water-welke-voertuigen-betalen-wegenbelasting",
+      "summary": "Naar aanleiding van ons eerdere verhaal over de wegenbelasting voor landbouwvoertuigen kwamen er veel reacties binnen. Dat leverde een nieuwe vraag op voor Zoek het uit!: hoe zit het met al die andere voertuigen?",
+      "publishedAt": "2026-12-27T09:00:02.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "publishedAt": "2026-12-26T13:05:14.000Z"
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "publishedAt": "2026-12-27T06:48:17.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,42 +46,42 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Hevige sneeuwval Oostenrijk leidt tot verhoogd lawinegevaar en afgesloten wegen",
-      "url": "https://nos.nl/l/2645424",
-      "summary": "Vanwege zware sneeuwval in Oostenrijk geldt op meerdere plekken een hoog lawinegevaar. Sommige wegen zijn afgesloten en het dorp Prägraten am Grossvenediger is zelfs sinds gisteravond onbereikbaar. Meer dan 1100 inwoners en toeristen zitten daardoor vast.",
-      "publishedAt": "2026-12-26T15:58:32.000Z"
+      "title": "Aantal bloemisten daalt: 'Het is geen vetpot, je moet gek zijn van het vak'",
+      "url": "https://nos.nl/l/2645475",
+      "summary": "\"Het is echt mijn kindje, dus het doet pijn om te stoppen\", zegt Petri Rijsdijk. Toch sloot ze afgelopen donderdag na bijna 25 jaar definitief de deur van haar Leidse bloemenwinkel Fiori. De zelfverklaarde 'vakgek' zocht tevergeefs naar opvolging.",
+      "publishedAt": "2026-12-27T10:30:01.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Mischa uit Emmen viert kerst net even wat extremer: 'In de zomer bezig met voorbereidingen'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19017507/mischa-uit-emmen-viert-kerst-net-even-wat-extremer-in-de-zomer-bezig-met-voorbereidingen",
-      "summary": "Kerst. Voor velen hét moment om eens flink uit te pakken. Met gourmetschotels, uitbundige feestverlichting of een buffet waarvan de hele wijk mag meesmikkelen. Maar er is altijd baas boven baas. Mischa Bloem uit Bargeres is daarvan een voorbeeld.",
-      "publishedAt": "2026-12-26T16:00:01.000Z"
+      "title": "Sloopkogel door eerste woningen Zeeheldenbuurt in Hoogeveen: 'Belangrijke stap gezet'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19065111/sloopkogel-door-eerste-woningen-zeeheldenbuurt-in-hoogeveen-belangrijke-stap-gezet",
+      "summary": "In totaal gaat door 148 sociale huurwoningen in de wijk een sloopkogel, waar dan weer 200 nieuwe huizen voor moeten terugkomen.",
+      "publishedAt": "2026-12-27T06:00:02.000Z"
     }
   ],
   "topics": [
     {
       "id": "tech",
-      "source": "BBC News",
-      "lang": "en",
+      "source": "NOS",
+      "lang": "nl",
       "label": "Tech",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "publishedAt": "2026-12-26T00:15:05.000Z"
+      "title": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
+      "url": "https://nos.nl/l/2645268",
+      "summary": "De rechter heeft de verkoop van Meta-camerabrillen in Nederland per direct verboden. Ze zouden het mensen te makkelijk maken om anderen stiekem te filmen of te fotograferen.",
+      "publishedAt": "2026-12-24T17:51:06.000Z"
     },
     {
       "id": "ai",
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "publishedAt": "2026-12-25T23:25:29.000Z"
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Weer enkele intercity's tussen Den Haag en Leiden na brand in stroomstation",
-      "url": "https://nos.nl/l/2645406"
+      "title": "Dit verandert in 2027: kraanwater duurder, jeugdloon omhoog, einde saldering en meer",
+      "url": "https://nos.nl/l/2645452"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Gijzelnemers Pompekliniek zijn tbs'ers van 52 en 38 jaar, raakten allebei gewond",
-      "url": "https://nos.nl/l/2645400"
+      "title": "Grote brand in botenloods van Fries jachtbedrijf",
+      "url": "https://nos.nl/l/2645451"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Advocaat: moeder en dochter door Duitsland teruggestuurd naar Syrië",
-      "url": "https://nos.nl/l/2645416"
+      "title": "Met inboedel en al vluchten inwoners van Paraguayaans rivierdorp voor hoogwater",
+      "url": "https://nos.nl/l/2645473"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Hongarije ontworstelt zich aan Orbán, hoelang blijft hij zelf nog buiten schot?",
-      "url": "https://nos.nl/l/2645413"
+      "title": "Zeker negen mensen doodgedrukt bij concert in stadion Kameroen",
+      "url": "https://nos.nl/l/2645471"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Schots schaap met drie (eigenlijk vier) hoorns als experiment bij natuurgebied in Balloo",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19056318/schots-schaap-met-drie-eigenlijk-vier-hoorns-als-experiment-bij-natuurgebied-in-balloo"
+      "title": "Ook dieren in Drenthe maakten er een bijzonder 2026 van",
+      "url": "https://www.rtvdrenthe.nl/nieuws/18972804/ook-dieren-in-drenthe-maakten-er-een-bijzonder-2026-van"
     }
   ]
 }
