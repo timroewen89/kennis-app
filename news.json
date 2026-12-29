@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-28T21:28:16.719Z",
+  "generatedAt": "2026-12-29T12:32:52.129Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Waterlekkage en stroomuitval in Rotterdamse gevangenis De Schie",
-      "url": "https://nos.nl/l/2645686",
-      "summary": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en stroomuitval. Hulpdiensten zijn opgeroepen en gaan samen bekijken welke maatregelen nodig zijn, laat de veiligheidsregio weten. Volgens een woordvoerder is de stroom in de gevangenis gedeeltelijk uitgevallen.",
-      "publishedAt": "2026-12-28T21:19:07.000Z"
+      "title": "'Verdachte schoot cipier niet in opwelling dood op NDSM-kade'",
+      "url": "https://nos.nl/l/2645737",
+      "summary": "De 37-jarige Amin D. heeft op vrijdag 25 september niet in een opwelling de 61-jarige gevangenbewaarder Marcel doodgeschoten op een terras in Amsterdam-Noord. Daarvoor zijn genoeg aanwijzingen zegt de rechtbank in Amsterdam, waar vandaag de rechtszaak begon tegen D.",
+      "publishedAt": "2026-12-29T12:07:12.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Daantje zoekt een thuis en ze is niet de enige: 'Dit is de afgelopen 25 jaar niet voorgekomen'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19045194/daantje-zoekt-een-thuis-en-ze-is-niet-de-enige-dit-is-de-afgelopen-25-jaar-niet-voorgekomen",
-      "summary": "Wellicht is het u dit jaar wel opgevallen in uw buurt: er zijn veel meer zwerfkatten dan voorgaande jaren. Bij het Drents Dierentehuis in Beilen zijn de aantallen de afgelopen 25 jaar niet zo hoog geweest.",
-      "publishedAt": "2026-12-28T20:00:02.000Z"
+      "title": "Drenten dupe van bankstoring: uitkeringen niet uitbetaald",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19070877/drenten-dupe-van-bankstoring-uitkeringen-niet-uitbetaald",
+      "summary": "Meerdere gemeenten in Drenthe kunnen geen betalingen verrichten. Dit komt door een storing bij de BNG bank. Onder meer de gemeenten Assen, Meppel, Coevorden en Hoogeveen kampen met problemen.",
+      "publishedAt": "2026-12-29T11:49:23.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "publishedAt": "2026-12-28T10:58:53.000Z"
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "publishedAt": "2026-12-29T01:41:10.000Z"
     },
     {
       "id": "guardian-1",
@@ -46,20 +46,20 @@
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
-      "url": "https://nos.nl/l/2645685",
-      "summary": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van Nederlandse Gemeenten (VNG) bankieren \"veel gemeenten\" bij de bank, ook de VNG zelf is klant.",
-      "publishedAt": "2026-12-28T21:14:26.000Z"
+      "title": "Zand- en grindwinning langs Maas stopt na 20 jaar: 'Limburg stukje veiliger gemaakt'",
+      "url": "https://nos.nl/l/2645735",
+      "summary": "Na twintig jaar stopt deze week officieel de zand- en grindwinning langs de Maas tussen Maastricht en Roosteren. Het gaat om de Grensmaas, een onbevaarbaar deel van de rivier dat sinds 1839 de grens vormt tussen Nederlands en Belgisch Limburg.",
+      "publishedAt": "2026-12-29T11:53:20.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Esmée D. legt zich neer bij celstraf, geen hoger beroep",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19069236/esmee-d-legt-zich-neer-bij-celstraf-geen-hoger-beroep",
-      "summary": "Esmée D. uit Assen gaat niet in hoger beroep tegen haar veroordeling voor de moord op haar 34-jarige ex-partner Ruben. Vorige week kreeg D. een celstraf van 22 jaar.",
-      "publishedAt": "2026-12-28T19:43:27.000Z"
+      "title": "Oude gemeentehuis aan de Brink in Diever te koop voor krap 2 miljoen euro",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19068915/oude-gemeentehuis-aan-de-brink-in-diever-te-koop-voor-krap-2-miljoen-euro",
+      "summary": "Het oude gemeentehuis van Diever staat te koop. Het provinciale monument aan De Brink stond al een tijdje leeg. Wie 2 miljoen biedt, maakt een goede kans",
+      "publishedAt": "2026-12-29T10:30:02.000Z"
     }
   ],
   "topics": [
@@ -68,20 +68,20 @@
       "source": "BBC News",
       "lang": "en",
       "label": "Tech",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "publishedAt": "2026-12-28T03:37:58.000Z"
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "publishedAt": "2026-12-29T01:44:59.000Z"
     },
     {
       "id": "ai",
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "publishedAt": "2026-12-28T21:27:00.000Z"
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Drie mannen verdacht van poging tot moord op man die met steekwonden woning binnenreed",
-      "url": "https://nos.nl/l/2645684"
+      "title": "Buurt blikt terug op explosie Utrecht: 'De balken hingen naar beneden'",
+      "url": "https://nos.nl/l/2645725"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Jeugd-tbs voor dader moord op 15-jarige Tim uit Middelburg met jaar verlengd",
-      "url": "https://nos.nl/l/2645661"
+      "title": "Doorzichtige beugel wint aan populariteit, maar orthodontisten zijn bezorgd",
+      "url": "https://nos.nl/l/2645721"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Zes Nederlanders opgepakt voor reeks aanslagen in Antwerpen, onder wie 14-jarige jongens",
-      "url": "https://nos.nl/l/2645681"
+      "title": "Voor het eerst geen adopties vanuit Zuid-Korea na decennialange misstanden",
+      "url": "https://nos.nl/l/2645716"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Nog 10 mensen vermist na instorten woongebouw Leverkusen: 'Race tegen de klok'",
-      "url": "https://nos.nl/l/2645677"
+      "title": "Het jaar van geopolitieke aardverschuivingen: 'Er is geen weg meer terug'",
+      "url": "https://nos.nl/l/2645698"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Tienduizenden boeken krijgen op deze unieke plek een tweede leven: 'Iedereen gaat hier met een lach weg'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19068849/tienduizenden-boeken-krijgen-op-deze-unieke-plek-een-tweede-leven-iedereen-gaat-hier-met-een-lach-weg"
+      "title": "Honderden kilo's vuurwerk in beslag genomen aan Drents-Duitse grens",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19069464/honderden-kilos-vuurwerk-in-beslag-genomen-aan-drents-duitse-grens"
     }
   ]
 }
