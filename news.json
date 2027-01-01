@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2027-01-01T12:49:10.375Z",
+  "generatedAt": "2027-01-01T18:50:39.380Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Politie: jaarwisseling met twee gezichten, fors minder meldingen brandweer",
-      "url": "https://nos.nl/l/2646085",
-      "summary": "De politie kijkt terug op een jaarwisseling \"met twee gezichten\". Hoewel het aantal meldingen en incidenten beduidend lager lag dan vorig jaar, werden er nu al meer mensen gearresteerd dan bij de voorgaande jaarwisseling. De brandweer zag het aantal meldingen fors teruglopen.",
-      "publishedAt": "2027-01-01T12:23:03.000Z"
+      "title": "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
+      "url": "https://nos.nl/l/2646124",
+      "summary": "Een Pools museum heeft kleurenfoto's teruggevonden van de Poolse opstand in 1944 tegen de nazi-bezetters. Het Museum Opstand Warschau noemt het unieke afbeeldingen, omdat er tot nu toe alleen zwart-witbeelden bekend waren.",
+      "publishedAt": "2027-01-01T18:45:22.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Ziekenhuizen kijken verschillend terug op nieuwjaarsnacht: 'We merken dat het vuurwerkverbod werkt'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19078674/ziekenhuizen-kijken-verschillend-terug-op-nieuwjaarsnacht-we-merken-dat-het-vuurwerkverbod-werkt",
-      "summary": "De ziekenhuizen in Drenthe kijken verschillend terug op de jaarwisseling. Zo merken ze bij het Isala geen verschil na het vuurwerkverbod, maar in Assen bij het Wilhelmina Ziekenhuis en bij Treant merkten ze het wel.",
-      "publishedAt": "2027-01-01T12:11:02.000Z"
+      "title": "In Beeld: kopje onder het nieuwe jaar in",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19079622/in-beeld-kopje-onder-het-nieuwe-jaar-in",
+      "summary": "In Reest maakten jong en oud hun borst nat voor de ouderwets frisse nieuwjaarsduik.",
+      "publishedAt": "2027-01-01T17:00:01.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-      "publishedAt": "2027-01-01T11:53:42.000Z"
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "publishedAt": "2027-01-01T17:37:50.000Z"
     },
     {
       "id": "guardian-1",
@@ -39,27 +39,27 @@
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
       "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola",
-      "publishedAt": "2027-01-01T10:45:20.000Z"
+      "publishedAt": "2027-01-01T15:49:49.000Z"
     },
     {
       "id": "nos-2",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Hack bij sollicitatieplatform treft ook politie: opsporingsonderzoek gestart",
-      "url": "https://nos.nl/l/2646080",
-      "summary": "Ook de politie is slachtoffer van de hack bij het sollicitatieplatform Ubeeo. Gisteren bleek dat cybercriminelen mogelijk gegevens van vele tienduizenden sollicitanten in handen hebben gekregen.",
-      "publishedAt": "2027-01-01T11:14:09.000Z"
+      "title": "Twee kinderen in Utrecht zwaargewond door vuurwerk",
+      "url": "https://nos.nl/l/2646120",
+      "summary": "In Utrecht zijn twee kinderen ernstig gewond geraakt bij een vuurwerkincident. Ze waren bezig met het afsteken van vuurwerk toen het misging, zegt de politie tegen RTV Utrecht.",
+      "publishedAt": "2027-01-01T18:05:01.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Auto te water in Meppel",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19079382/auto-te-water-in-meppel",
-      "summary": "Een auto is in Meppel in het water terechtgekomen. Het ongeluk gebeurde aan de Hoogeveenseweg. Niemand zat in de auto.",
-      "publishedAt": "2027-01-01T11:41:13.000Z"
+      "title": "Traditionele plassies nergens meer verkrijgbaar: 'Vroeger kon je ze bij elke bakker halen'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19074900/traditionele-plassies-nergens-meer-verkrijgbaar-vroeger-kon-je-ze-bij-elke-bakker-halen",
+      "summary": "Een mailtje van Pieta Bremer uit Zuidlaren heeft heel wat losgemaakt. Gistermiddag vroeg zij zich af waar de plassies zijn gebleven, een zachte koek die gegeten wordt met oud en nieuw. Wat volgde was een zoektocht.",
+      "publishedAt": "2027-01-01T13:00:01.000Z"
     }
   ],
   "topics": [
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "publishedAt": "2026-12-31T19:27:58.000Z"
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "publishedAt": "2027-01-01T18:00:00.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Dode in vakantiewoning Ameland, verdachte opgepakt",
-      "url": "https://nos.nl/l/2646078"
+      "title": "Eerste sneeuw van het jaar gevallen, al blijft het niet lang wit",
+      "url": "https://nos.nl/l/2646115"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
-      "url": "https://nos.nl/l/2646075"
+      "title": "Schade aan vernielde dorpsdino Boxtel ruim 30.000 euro: 'Dit is zo verdrietig'",
+      "url": "https://nos.nl/l/2646110"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Zeker twaalf doden gemeld in Gaza door Israëlische aanvallen",
-      "url": "https://nos.nl/l/2646079"
+      "title": "400.000 huishoudens zonder stroom in Frankrijk door storm Eric",
+      "url": "https://nos.nl/l/2646111"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
-      "url": "https://nos.nl/l/2646072"
+      "title": "Louie Pérez (73) van Los Lobos overleden, bekend van hit La Bamba",
+      "url": "https://nos.nl/l/2646109"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Kinderafdeling WZA draaide vannacht gewoon door: 'Voor het eerst samen met z'n viertjes'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19078191/kinderafdeling-wza-draaide-vannacht-gewoon-door-voor-het-eerst-samen-met-zn-viertjes"
+      "title": "Drukte bij de ziekenhuizen tijdens jaarwisseling: 'Mensen drinken meer alcohol'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19078674/drukte-bij-de-ziekenhuizen-tijdens-jaarwisseling-mensen-drinken-meer-alcohol"
     }
   ]
 }
