@@ -1,65 +1,65 @@
 {
-  "generatedAt": "2026-12-31T18:40:27.743Z",
+  "generatedAt": "2027-01-01T12:49:10.375Z",
   "items": [
     {
       "id": "nos-1",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist",
-      "url": "https://nos.nl/l/2646025",
-      "summary": "Na een hack bij sollicitatieplatform Ubeeo zijn mogelijk gegevens van vele tienduizenden sollicitanten in handen gekomen van cybercriminelen. Volgens Ubeeo is de aanval opgeëist door iemand die lid zegt te zijn van hackersgroep ShinyHunters.",
-      "publishedAt": "2026-12-31T16:46:40.000Z"
+      "title": "Politie: jaarwisseling met twee gezichten, fors minder meldingen brandweer",
+      "url": "https://nos.nl/l/2646085",
+      "summary": "De politie kijkt terug op een jaarwisseling \"met twee gezichten\". Hoewel het aantal meldingen en incidenten beduidend lager lag dan vorig jaar, werden er nu al meer mensen gearresteerd dan bij de voorgaande jaarwisseling. De brandweer zag het aantal meldingen fors teruglopen.",
+      "publishedAt": "2027-01-01T12:23:03.000Z"
     },
     {
       "id": "rtvdrenthe-1",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "Nieuwe nummer 1 voor Drentse 1000: 'Dit nummer is een heel eigen leven gaan leiden'",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19075932/nieuwe-nummer-1-voor-drentse-1000-dit-nummer-is-een-heel-eigen-leven-gaan-leiden",
-      "summary": "Drenthe heeft een nieuwe nummer 1 van de Drentse 1000 gekozen. In de lijst der lijsten gingen de meeste stemmen dit jaar naar Hier kom ik weg",
-      "publishedAt": "2026-12-31T18:30:01.000Z"
+      "title": "Ziekenhuizen kijken verschillend terug op nieuwjaarsnacht: 'We merken dat het vuurwerkverbod werkt'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19078674/ziekenhuizen-kijken-verschillend-terug-op-nieuwjaarsnacht-we-merken-dat-het-vuurwerkverbod-werkt",
+      "summary": "De ziekenhuizen in Drenthe kijken verschillend terug op de jaarwisseling. Zo merken ze bij het Isala geen verschil na het vuurwerkverbod, maar in Assen bij het Wilhelmina Ziekenhuis en bij Treant merkten ze het wel.",
+      "publishedAt": "2027-01-01T12:11:02.000Z"
     },
     {
       "id": "bbc-1",
       "source": "BBC News",
       "lang": "en",
       "label": null,
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "publishedAt": "2026-12-31T17:53:40.000Z"
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "publishedAt": "2027-01-01T11:53:42.000Z"
     },
     {
       "id": "guardian-1",
       "source": "The Guardian",
       "lang": "en",
       "label": null,
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections",
-      "publishedAt": "2026-12-31T06:00:44.000Z"
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola",
+      "publishedAt": "2027-01-01T10:45:20.000Z"
     },
     {
       "id": "nos-2",
       "source": "NOS",
       "lang": "nl",
       "label": null,
-      "title": "Dodental na lawine in Kashmir naar 65, reddingsoperatie verloopt stroef",
-      "url": "https://nos.nl/l/2646022",
-      "summary": "Het dodental van de lawine in het Indiase deel van Kashmir is opgelopen naar 65, melden de Indiase autoriteiten. Nog altijd worden veel mensen vermist, al worden geen aantallen meer genoemd. Vanochtend was er nog sprake van tientallen vermisten.",
-      "publishedAt": "2026-12-31T16:29:30.000Z"
+      "title": "Hack bij sollicitatieplatform treft ook politie: opsporingsonderzoek gestart",
+      "url": "https://nos.nl/l/2646080",
+      "summary": "Ook de politie is slachtoffer van de hack bij het sollicitatieplatform Ubeeo. Gisteren bleek dat cybercriminelen mogelijk gegevens van vele tienduizenden sollicitanten in handen hebben gekregen.",
+      "publishedAt": "2027-01-01T11:14:09.000Z"
     },
     {
       "id": "rtvdrenthe-2",
       "source": "RTV Drenthe",
       "lang": "nl",
       "label": "Nieuws uit Drenthe",
-      "title": "In Beeld: in de hele provincie oliebollen bakken",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19077087/in-beeld-in-de-hele-provincie-oliebollen-bakken",
-      "summary": "Oliebollen horen bij oud en nieuw. In heel de provincie worden ze vandaag volop gegeten, maar vooral ook gebakken.",
-      "publishedAt": "2026-12-31T17:00:01.000Z"
+      "title": "Auto te water in Meppel",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19079382/auto-te-water-in-meppel",
+      "summary": "Een auto is in Meppel in het water terechtgekomen. Het ongeluk gebeurde aan de Hoogeveenseweg. Niemand zat in de auto.",
+      "publishedAt": "2027-01-01T11:41:13.000Z"
     }
   ],
   "topics": [
@@ -78,10 +78,10 @@
       "source": "TechCrunch",
       "lang": "en",
       "label": "AI",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "publishedAt": "2026-12-31T18:30:00.000Z"
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "publishedAt": "2026-12-31T19:27:58.000Z"
     }
   ],
   "brief": [
@@ -89,36 +89,36 @@
       "id": "binnenland-1",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Verdachten in zaak rond steekpartij Poortugaal blijven nog zeker twee weken vast",
-      "url": "https://nos.nl/l/2646021"
+      "title": "Dode in vakantiewoning Ameland, verdachte opgepakt",
+      "url": "https://nos.nl/l/2646078"
     },
     {
       "id": "binnenland-2",
       "source": "NOS",
       "label": "Binnenland",
-      "title": "Opnieuw vuurwerk gevonden: berging in Katwijk, schuur in Gouda, huis in Maastricht",
-      "url": "https://nos.nl/l/2646020"
+      "title": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
+      "url": "https://nos.nl/l/2646075"
     },
     {
       "id": "buitenland-3",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
-      "url": "https://nos.nl/l/2646011"
+      "title": "Zeker twaalf doden gemeld in Gaza door Israëlische aanvallen",
+      "url": "https://nos.nl/l/2646079"
     },
     {
       "id": "buitenland-4",
       "source": "NOS",
       "label": "Buitenland",
-      "title": "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
-      "url": "https://nos.nl/l/2646010"
+      "title": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
+      "url": "https://nos.nl/l/2646072"
     },
     {
       "id": "drenthe-5",
       "source": "RTV Drenthe",
       "label": "Drenthe",
-      "title": "Waarom knallen Drenten met carbid? Van kwajongensstreek tot oudejaarstraditie",
-      "url": "https://www.rtvdrenthe.nl/nieuws/19054719/waarom-knallen-drenten-met-carbid-van-kwajongensstreek-tot-oudejaarstraditie"
+      "title": "Kinderafdeling WZA draaide vannacht gewoon door: 'Voor het eerst samen met z'n viertjes'",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19078191/kinderafdeling-wza-draaide-vannacht-gewoon-door-voor-het-eerst-samen-met-zn-viertjes"
     }
   ]
 }
